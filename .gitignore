@@ -1,0 +1,89 @@
+# ==========================================
+# Python Core
+# ==========================================
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Distribution / packaging
+bin/
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# ==========================================
+# Virtual Environments
+# ==========================================
+.venv/
+venv/
+ENV/
+env/
++venv/
+.env/
+env.bak/
+venv.bak/
+
+# ==========================================
+# Jupyter Notebooks & Lab
+# ==========================================
+.ipynb_checkpoints
+*/.ipynb_checkpoints/*
+lock-wscript
+.jupyter_server_config.py
+
+# JupyterLab workspaces and cache
+.jupyterlab_workspaces/
+
+# ==========================================
+# AI / Data Science (Optional but Recommended)
+# ==========================================
+# Ignore large dataset directories (create a 'data/' folder for your raw files)
+data/
+datasets/
+*.csv
+*.xlsx
+*.pkl
+*.pickle
+*.h5
+*.npy
+*.npz
+
+# ML model weights/checkpoints
+models/
+*.pt
+*.pth
+*.onnx
+checkpoint/
+
+# TensorBoard logs
+logs/
+
+# ==========================================
+# Security & Configuration
+# ==========================================
+# Keep your API keys, tokens, and DB passwords safe
+.env
+.secrets
+secrets.json
+
+# ==========================================
+# IDEs & System Files
+# ==========================================
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
